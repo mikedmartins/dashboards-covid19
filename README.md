@@ -1,14 +1,30 @@
-<h1 align="center">DASHBOARD COVID-19</h1>
+# Dashboard COVID-19
 
-<h3>COVID-19</h3>
+> Dashboard em Power BI com a evolução de casos e óbitos de COVID-19 no Brasil, com filtros por período e localidade.
 
-:hammer: Funcionalidades do projeto- Dashboard com detalhamento de casos x óbitos
-<br>
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
-filtros por ano, região, estados e por período.
-<br><br>
+## Funcionalidades
 
-	
-![Badge em Desenvolvimento](http://img.shields.io/static/v1?label=STATUS&message=%20CONCLUÍDO&color=GREEN&style=for-the-badge)
+- Comparativo de casos x óbitos
+- Filtros por ano, região, estado e período
+- Base com latitude e longitude dos 5.570 municípios brasileiros para os mapas
 
-<hr>
+## Arquivos
+
+```
+BI - covid.pbix            relatório do Power BI
+latitude_longitude.xlsx    coordenadas dos municípios (código IBGE, UF)
+```
+
+## Como abrir
+
+Abra `BI - covid.pbix` no [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
+
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
+
+---
+
+Feito por [Mike Martins](https://github.com/mikedmartins) · Fortaleza, CE
